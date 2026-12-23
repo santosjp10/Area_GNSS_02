@@ -1,0 +1,28 @@
+GeoÁrea GNSS v3.0 - publicação no GitHub Pages
+
+Este pacote substitui a v2.8 e a v2.9. Não é preciso publicar a 2.9 antes.
+
+1. Antes de publicar, abra o aplicativo atual e exporte em GeoJSON os
+   projetos importantes. É só precaução: a atualização mantém os dados.
+2. No repositório Area_GNSS_02, use Add file > Upload files.
+3. Arraste TODO o conteúdo desta pasta, inclusive a pasta "vendor".
+   O index.html substitui o anterior.
+4. Confirme em Commit changes e aguarde alguns minutos.
+5. Abra https://santosjp10.github.io/Area_GNSS_02/ com internet e
+   recarregue uma vez. Em Config > Sobre deve aparecer a versão 3.0.
+6. Ative o modo avião e abra de novo: o aplicativo deve carregar.
+
+MAPA PRÓPRIO SEM INTERNET (QGIS)
+  Caixa de Ferramentas > Ferramentas raster > Gerar blocos XYZ (MBTiles).
+  Extensão do talhão, zoom de 14 a 19, formato JPG, até 300 MB.
+  No aplicativo: Config > Modo Offline > Importar mapa próprio.
+
+ALTITUDE
+  A correção geoidal vem desligada. O modo automático usa o EGM96, modelo
+  global aproximado (não oficial). Para trabalho técnico, consulte N no
+  hgeoHNOR2020/IBGE e use o modo Manual.
+
+Em versões futuras, altere o número em dois lugares:
+  - sw.js: const CACHE = 'geoarea-v3.0'
+  - index.html: const APP_VERSAO = '3.0' (e os textos do título e do Sobre)
+Se o número em sw.js não mudar, os celulares podem manter arquivos antigos.
