@@ -3,7 +3,7 @@
   "short_name": "GeoÁrea",
   "description": "Coleta de vértices com GNSS e cálculo geodésico de área, com uso offline",
   "lang": "pt-BR",
-  "id": "./",
+  "id": "/Area_GNSS_02/",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

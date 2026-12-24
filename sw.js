@@ -1,6 +1,6 @@
 // Service Worker do GeoÁrea GNSS
 // A cada nova versão do aplicativo, altere o número abaixo.
-const CACHE = 'geoarea-v3.0';
+const CACHE = 'geoarea-v3.0.1';
 const ARQUIVOS = [
     './', './index.html', './manifest.webmanifest',
     './vendor/leaflet.css', './vendor/leaflet.js', './vendor/jspdf.umd.min.js', './vendor/egm96-brasil.js',
